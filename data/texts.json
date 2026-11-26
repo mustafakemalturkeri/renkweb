@@ -42,9 +42,9 @@
     "countdown": {
       "enabled": true,
       "targetDate": "2026-11-27T00:00:00",
-      "title": "Yeni albümümüz Yalın Dünya'ya kalan süre:",
+      "title": "Yalın Dünya:",
       "image": "assets/img/yalin_dunya.jpg",
-      "link": "#",
+      "link": "https://open.spotify.com/album/0kShoOSNqA0qOqijtZsKBA",
       "description": " ",
       "labels": {
         "days": "Gün",
@@ -149,7 +149,7 @@
         "year": "2026",
         "description": " ",
         "cover": "assets/img/yalin_dunya.jpg",
-        "spotifyUrl": "#"
+        "spotifyUrl": "https://open.spotify.com/album/0kShoOSNqA0qOqijtZsKBA"
       },
       {
         "title": "Ayin I",

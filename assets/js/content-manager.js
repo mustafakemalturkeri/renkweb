@@ -77,7 +77,7 @@ class ContentManager {
                                 <div class="countdown-section" data-aos="fade-up" data-aos-delay="600">
                                     <h3 class="countdown-title" data-aos="fade-up" data-aos-delay="900">${heroData.countdown.title}</h3>
                                     <p class="countdown-description" data-aos="fade-up" data-aos-delay="1100">${heroData.countdown.description}</p>
-                                    <div class="countdown-timer" data-target="${heroData.countdown.targetDate}" data-aos="fade-up" data-aos-delay="1800">
+                                    <div class="countdown-timer" data-target="${heroData.countdown.targetDate}" data-link="${heroData.countdown.link || ''}" data-aos="fade-up" data-aos-delay="1800">
                                         <div class="countdown-item">
                                             <span class="countdown-number" id="days">00</span>
                                             <span class="countdown-label" id="days-label">${heroData.countdown.labels ? heroData.countdown.labels.days : 'Gün'}</span>
